@@ -1,0 +1,133 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f6f8fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: center;
+}
+
+header {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+/* Hide default file input */
+#image-upload {
+  display: none;
+}
+
+.upload-label {
+  background-color: #007bff;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+}
+
+button:disabled {
+  background-color: #c8e6c9;
+  cursor: default;
+}
+
+.toggle-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.toggle-btn.active {
+  background-color: #28a745;
+}
+
+.toggle-btn:hover:not(:disabled) {
+  background-color: #5a6268;
+}
+
+.toggle-btn.active:hover:not(:disabled) {
+  background-color: #218838;
+}
+
+.zoom-btn {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.zoom-btn:hover:not(:disabled) {
+  background-color: #138496;
+}
+
+.canvas-container {
+  width: 90%;
+  max-width: 650px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 1rem;
+  position: relative;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#drawing-canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  background-color: white;
+  cursor: crosshair;
+  transition: transform 0.2s ease;
+}
+
+.palette-container {
+  width: 90%;
+  max-width: 650px;
+  margin-bottom: 1rem;
+}
+
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.palette .color-swatch {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.palette .color-swatch.selected {
+  border-color: #000;
+  border-width: 3px;
+}
+
+footer {
+  margin-top: auto;
+  padding: 1rem;
+  text-align: center;
+  background-color: #fafafa;
+  width: 100%;
+  box-shadow: 0 -1px 4px rgba(0,0,0,0.1);
+}

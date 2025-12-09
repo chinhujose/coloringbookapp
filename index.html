@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Coloring Book</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>HTML5 Coloring Book</h1>
+    <p>Upload a line drawing and color it using the palette below.</p>
+  </header>
+
+  <!-- Upload section -->
+  <div class="controls">
+    <label for="image-upload" class="upload-label">Select image</label>
+    <input type="file" id="image-upload" accept="image/*" />
+    <button id="undo-btn" disabled>Undo</button>
+    <button id="redo-btn" disabled>Redo</button>
+    <button id="border-toggle-btn" class="toggle-btn">Border Lines: ON</button>
+    <button id="zoom-in-btn" class="zoom-btn">Zoom In</button>
+    <button id="zoom-out-btn" class="zoom-btn">Zoom Out</button>
+  </div>
+
+  <!-- Canvas wrapper -->
+  <div class="canvas-container">
+    <canvas id="drawing-canvas" width="600" height="600"></canvas>
+  </div>
+
+  <!-- Palette section -->
+  <div class="palette-container">
+    <h2>Choose a color:</h2>
+    <div id="palette" class="palette"></div>
+  </div>
+
+  <footer>
+    <p>Tip: Use a simple black-and-white line drawing for best results.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
